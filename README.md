@@ -19,7 +19,7 @@ Arrancar localmente (opciones)
   - Importa el SQL si hace falta:
 
     ```powershell
-    cd C:\Users\Tony\Desktop\angular-crud
+    cd C:\Users\NAME\Desktop\angular-crud-api
     mysql -u root -p < .\database\database.sql
     ```
 
@@ -28,7 +28,7 @@ Arrancar localmente (opciones)
 2) Usando Docker (rápido y aislado)
 
   ```powershell
-  docker run --name mysql-angular-crud -e MYSQL_ROOT_PASSWORD=root -e MYSQL_DATABASE=database -v "C:\Users\Tony\Desktop\angular-crud\database":/docker-entrypoint-initdb.d -p 3306:3306 -d mysql:5.7
+  docker run --name mysql-angular-crud -e MYSQL_ROOT_PASSWORD=root -e MYSQL_DATABASE=database -v "C:\Users\NAME\Desktop\angular-crud-api\database":/docker-entrypoint-initdb.d -p 3306:3306 -d mysql:5.7
   docker logs -f mysql-angular-crud
   ```
 
@@ -39,7 +39,7 @@ Ejecutar la API
   1. Instala dependencias (si no lo has hecho):
 
      ```powershell
-     cd C:\Users\Tony\Desktop\angular-crud
+     cd C:\Users\Name\Desktop\angular-crud-api
      npm install
      ```
 
@@ -62,12 +62,4 @@ Endpoints de ejemplo
 - `GET /api/v1/orders` → órdenes
 - `GET /api/v1/ordersproducts` → productos de órdenes
 
-Notas
-- Añadí `.gitignore` para evitar subir `node_modules/` y `build/`.
-- El proyecto contiene el JS ya compilado en `build/`, por eso `node build/index.js` funciona sin compilar.
 
-Publicar en GitHub
-- Abre GitHub Desktop, añade el repositorio local (File → Add Local Repository) apuntando a esta carpeta y luego usa "Publish repository" para subirlo a tu cuenta.
-
-Contacto
-- Si quieres, puedo: renombrar la carpeta, inicializar git y publicar el repo remoto por ti (necesitarás aceptar en tu cuenta), o solo dejar el commit local listo.
