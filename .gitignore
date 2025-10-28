@@ -1,0 +1,14 @@
+node_modules/
+build/
+.env
+npm-debug.log*
+.DS_Store
+.vscode/
+.idea/
+coverage/
+dist/
+logs/
+*.log
+/.parcel-cache
+/.pnp/
+/.pnp.js
